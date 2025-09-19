@@ -1,0 +1,31 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="PW_Lab8.MainWindow"
+        Title="PW_Lab8"
+        Width="540"
+        Height="480">
+    <StackPanel Margin="20" Spacing="10">
+      <TextBlock Text="Karcianki" FontSize="32"></TextBlock>
+      <TextBlock Text="Zaloguj się" FontSize="22"/>
+
+      <StackPanel Spacing="10">
+        <TextBlock Text="Nazwa użytkownika"/>
+        <TextBox x:Name="UsernameBox" Watermark="np. kasia" />
+        <TextBlock x:Name="ErrorText"
+                   Foreground="Red"
+                   IsVisible="False"
+                   TextWrapping="Wrap"/>
+        <StackPanel Orientation="Horizontal" Spacing="10">
+          <Button Content="Zaloguj" Click="OnLoginClick"/>
+          <Button Content="Utwórz konto" Click="OnCreateClick"/>
+          <Button Content="Wyjście" Click="OnExitClick"/>
+        </StackPanel>
+      </StackPanel>
+
+      <TextBlock Opacity="0.7" FontSize="12"
+                 Text="Hasła nie są używane — identyfikacja tylko po nazwie użytkownika."/>
+    </StackPanel>
+</Window>

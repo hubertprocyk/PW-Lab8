@@ -1,0 +1,27 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="PW_Lab8.MemoryWindow"
+        Title="MemoryWindow">
+  <Grid RowDefinitions="Auto,*" Margin="16" RowSpacing="12">
+    <!-- Pasek z timerem i anulowaniem -->
+    <DockPanel>
+      <TextBlock x:Name="TimerText"
+                 Text="Czas: 0.0 s"
+                 FontSize="18"
+                 FontWeight="SemiBold"
+                 Margin="0,0,12,0"/>
+      <Button Content="Anuluj"
+              DockPanel.Dock="Right"
+              Click="OnCancelClick"/>
+    </DockPanel>
+    
+    <Border Grid.Row="1" BorderThickness="1" Padding="8" CornerRadius="6">
+      <ScrollViewer HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
+        <UniformGrid x:Name="Board" Rows="4" Columns="13" />
+      </ScrollViewer>
+    </Border>
+  </Grid>
+</Window>
